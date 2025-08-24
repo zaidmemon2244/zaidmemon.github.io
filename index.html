@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zaid Memon | Mechanical Engineering Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f9fa;
+      color: #333;
+    }
+    header {
+      background: #004080;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 2.5rem; }
+    header p { margin: 0.5rem 0 0; }
+    nav {
+      background: #00264d;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: white;
+      padding: 1rem;
+      text-decoration: none;
+    }
+    nav a:hover { background: #0059b3; }
+    section { padding: 2rem; max-width: 900px; margin: auto; }
+    h2 { color: #004080; margin-bottom: 1rem; }
+    .project {
+      background: white;
+      margin-bottom: 1.5rem;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .project h3 { margin-top: 0; }
+    .project img {
+      max-width: 100%;
+      border-radius: 6px;
+      margin-top: 0.5rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #004080;
+      color: white;
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 1rem;
+    }
+    .skills-grid div {
+      background: white;
+      padding: 1rem;
+      text-align: center;
+      border-radius: 6px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Zaid Memon</h1>
+    <p>Mechanical Engineering Student | Michigan State University</p>
+    <p><a href="mailto:ahmedz17@msu.edu" style="color:white;">ahmedz17@msu.edu</a> | <a href="https://www.linkedin.com/in/zaid-memon2027" style="color:white;">LinkedIn</a> | <a href="Zaid_Memon_Resume.pdf" style="color:white;">Download Résumé</a></p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a sophomore Mechanical Engineering student at Michigan State University passionate about automotive engineering, CAD design, and electric vehicle systems. I have hands-on experience with designing and fabricating an electric go-kart, and I am building skills in simulation, prototyping, and programming to prepare for internships in Summer 2026.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Competition Electric Go-Kart (2023)</h3>
+      <p><strong>What it is:</strong> Designed and fabricated an electric go-kart for competition, securing 2nd place overall and in race performance.</p>
+      <p><strong>What I did:</strong> Led design/testing of drivetrain and chassis, applied CAD and fabrication techniques, and optimized performance under race conditions.</p>
+      <img src="images/gokart.jpg" alt="Electric Go-Kart" />
+    </div>
+
+    <div class="project">
+      <h3>EV Go-Kart Performance Simulator (2025)</h3>
+      <p><strong>What it is:</strong> A MATLAB/Python tool predicting acceleration, top speed, and range of an electric go-kart.</p>
+      <p><strong>What I did:</strong> Modeled drivetrain dynamics with torque curves, drag, and rolling resistance. Generated plots validated against published kart data.</p>
+      <img src="images/ev-sim-graph.png" alt="EV Go-Kart Simulation Graph" />
+      <p><a href="https://github.com/zaidmemon/ev-kart-simulator">[View Code on GitHub]</a></p>
+    </div>
+
+    <div class="project">
+      <h3>Suspension Test Rig (2025)</h3>
+      <p><strong>What it is:</strong> A desktop-scale rig to measure spring deflection under load, simulating vehicle suspension behavior.</p>
+      <p><strong>What I did:</strong> Designed in SolidWorks, fabricated with 3D printing/hardware, and analyzed experimental load-deflection data in MATLAB.</p>
+      <img src="images/suspension-rig.jpg" alt="Suspension Test Rig" />
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div>SolidWorks / Fusion 360</div>
+      <div>MATLAB</div>
+      <div>Python</div>
+      <div>ANSYS (Beginner)</div>
+      <div>Arduino</div>
+      <div>3D Printing & Machining</div>
+      <div>Vehicle Dynamics</div>
+      <div>Experimental Testing</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>📧 Email: <a href="mailto:ahmedz17@msu.edu">ahmedz17@msu.edu</a></p>
+    <p>🔗 LinkedIn: <a href="https://www.linkedin.com/in/zaid-memon2027">linkedin.com/in/zaid-memon2027</a></p>
+    <p>📄 Résumé: <a href="Zaid_Memon_Resume.pdf">Download PDF</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Zaid Memon | Mechanical Engineering Portfolio</p>
+  </footer>
+</body>
+</html>
